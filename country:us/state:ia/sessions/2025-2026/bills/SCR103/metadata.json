@@ -172,6 +172,7 @@
     "division_id": "ocd-division/country:us/state:ia"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-07T17:36:35Z"
+    "logs_latest_update": "2026-12-07T17:36:35Z",
+    "text_extraction_latest_update": "2026-12-07T17:37:54.862717Z"
   }
 }

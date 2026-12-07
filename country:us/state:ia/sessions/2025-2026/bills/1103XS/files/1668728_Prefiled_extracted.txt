@@ -1,0 +1,43 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SENATE FILE _____
+BY DICKEY
+A BILL FOR
+1 An Act relating to the use of automated vehicle noise enforcement
+2 systems.
+3 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1103XS (1) 92
+th/ns
+
+S.F. _____
+1 Section 1. NEW SECTION. 321P.4A Automated vehicle noise
+2 enforcement systems.
+3 1. A local authority shall not issue a citation for a
+4 violation detected by an automated vehicle noise enforcement
+5 system based on noise emitted from the use of a vehicle’s brake
+6 or exhaust system while the vehicle is reducing speed.
+7 2. A citation issued in violation of subsection 1 is void and
+8 unenforceable.
+9 3. For purposes of this section, “automated vehicle noise
+10 enforcement system” means a camera or other optical device
+11 designed to work in conjunction with a noise measuring device
+12 to detect and automatically capture or store an image or any
+13 accompanying data of a vehicle emitting noise that exceeds a
+14 specified noise level restriction.
+15 EXPLANATION
+16 The inclusion of this explanation does not constitute agreement with
+17 the explanation’s substance by the members of the general assembly.
+18 This bill prohibits local authorities from issuing a citation
+19 for a violation detected by an automated vehicle noise
+20 enforcement system, as defined in the bill, based on noise
+21 emitted from the use of a vehicle’s brake or exhaust system while
+22 the vehicle is reducing speed. A citation issued in violation of
+23 the bill is void and unenforceable.
+LSB 1103XS (1) 92
+-1- th/ns 1/1

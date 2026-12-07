@@ -1,0 +1,111 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+SENATE FILE _____
+BY DICKEY
+A BILL FOR
+1 An Act relating to the use of automated systems that detect
+2 traffic violations, including liability for traffic violations
+3 detected by automated systems.
+4 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1101XS (4) 92
+th/ns
+
+S.F. _____
+1 Section 1. NEW SECTION. 321P.4A Automated vehicle noise
+2 enforcement systems.
+3 1. A local authority shall not issue a citation for a
+4 violation detected by an automated vehicle noise enforcement
+5 system based on noise emitted from the use of a vehicle’s brake
+6 or exhaust system while the vehicle is reducing speed.
+7 2. A citation issued in violation of subsection 1 is void and
+8 unenforceable.
+9 3. For purposes of this section, “automated vehicle noise
+10 enforcement system” means a camera or other optical device
+11 designed to work in conjunction with a noise measuring device
+12 to detect and automatically capture or store an image or any
+13 accompanying data of a vehicle emitting noise that exceeds a
+14 specified noise level restriction.
+15 Sec. 2. Section 321P.7, subsection 2, paragraph a, Code 2027,
+16 is amended to read as follows:
+17 a. Notwithstanding subsection 1, a local authority shall
+18 provide the owner of a motor vehicle who receives a citation for
+19 a violation detected by a system with an opportunity to submit
+20 evidence that the owner was not operating the motor vehicle at
+21 the time of the violation. As part of the proceeding, the owner
+22 shall may provide the name and address of the person who was
+23 operating the motor vehicle at the time of the violation. A
+24 citation issued to an owner who submits evidence sufficient to
+25 prove that the owner was not operating the motor vehicle at the
+26 time of the violation shall be dismissed and the owner shall not
+27 be required to pay a fee if the citation is not amended pursuant
+28 to paragraph “b”.
+29 Sec. 3. NEW SECTION. 321P.7A Liability for violations other
+30 than speed violations.
+31 1. A local authority that issues a citation for a violation,
+32 other than for excessive speed, that was detected using a camera
+33 or other optical device designed to work in conjunction with
+34 another device to detect a violation of section 321.256, 321.257,
+35 321.436, or any other traffic law, and to automatically capture
+LSB 1101XS (4) 92
+-1- th/ns 1/3
+
+S.F. _____
+1 or store an image or any accompanying data of a motor vehicle
+2 violating the traffic law, shall provide the owner of the motor
+3 vehicle who received a citation with an opportunity to submit
+4 evidence that the owner was not operating the motor vehicle at
+5 the time of the violation.
+6 2. As part of the proceeding, the owner may provide the name
+7 and address of the person who was operating the motor vehicle at
+8 the time of the violation. Notwithstanding section 321.133, a
+9 citation issued to an owner who submits evidence sufficient to
+10 prove that the owner was not operating the motor vehicle at the
+11 time of the violation shall be dismissed and the owner shall not
+12 be required to pay a fee if the citation is not amended pursuant
+13 to subsection 3.
+14 3. A citation issued to the owner of a motor vehicle may be
+15 amended and issued to the person identified under subsection 2
+16 who was operating the motor vehicle.
+17 EXPLANATION
+18 The inclusion of this explanation does not constitute agreement with
+19 the explanation’s substance by the members of the general assembly.
+20 This bill prohibits local authorities from issuing a citation
+21 for a violation detected by an automated vehicle noise
+22 enforcement system, as defined in the bill, based on noise
+23 emitted from the use of a vehicle’s brake or exhaust system while
+24 the vehicle is reducing speed. A citation for a noise violation
+25 issued in violation of the bill is void and unenforceable.
+26 Under current law, a citation for a violation detected by an
+27 automated or remote system for traffic law enforcement must be
+28 issued to the owner of the identified motor vehicle. However,
+29 a local authority is required to provide the owner with an
+30 opportunity to submit evidence that the owner was not operating
+31 the motor vehicle at the time of the violation. As part of the
+32 proceeding, the owner must provide the name and address of the
+33 person who was operating the motor vehicle at the time of the
+34 violation. The bill authorizes rather than requires the vehicle
+35 owner to provide the name and address of the person who was
+LSB 1101XS (4) 92
+-2- th/ns 2/3
+
+S.F. _____
+1 operating the motor vehicle at the time of the violation.
+2 The bill requires a local authority that uses an automated
+3 system to capture images of traffic violations other than
+4 excessive speed to provide an opportunity for the vehicle owner
+5 to submit evidence that the owner was not operating the vehicle
+6 at the time of the violation.
+7 The bill requires a citation issued using any kind of
+8 automated system that captures images of traffic law violations
+9 to be dismissed without a fee imposed on the owner if the owner
+10 submits sufficient proof that the owner was not operating the
+11 motor vehicle at the time of the violation, and the citation is
+12 not amended and issued to another identified person.
+LSB 1101XS (4) 92
+-3- th/ns 3/3
