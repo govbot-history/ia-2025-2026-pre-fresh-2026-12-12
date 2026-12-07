@@ -9,10 +9,7 @@
   "subject": [
     "crops",
     "farming",
-    "income taxes",
-    "real property",
     "tax credits",
-    "taxation",
     "water quality"
   ],
   "abstracts": [],
@@ -24,7 +21,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Ways and Means. H.J. 03/09.",
+      "description": "Introduced, referred to Ways and Means.",
       "date": "2026-03-09",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

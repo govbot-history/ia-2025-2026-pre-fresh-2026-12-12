@@ -475,21 +475,6 @@
       "note": "Enrolled with Governor's Action",
       "links": [
         {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/attachments/SF473.html",
-          "media_type": "text/html"
-        },
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/SF473.pdf",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "Enrolled",
-      "links": [
-        {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SF473.html",
           "media_type": "text/html"
         },
@@ -519,10 +504,6 @@
     {
       "note": "Reprinted Marked Up",
       "links": [
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGRM/91/attachments/SF473.html",
-          "media_type": "text/html"
-        },
         {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/Attachments/SF473_GovLetter.pdf?layout=false",
           "media_type": "application/pdf"
@@ -555,7 +536,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8320",
@@ -566,7 +547,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8353",
@@ -577,7 +558,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8370",
@@ -588,7 +569,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5200",
@@ -599,7 +580,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Signed Enrolled Bill (PDF)",

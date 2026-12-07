@@ -39,13 +39,10 @@
     },
     {
       "description": "Subcommittee: Driscoll, Zimmer, and Zumbach.",
-      "date": "2026-01-26",
-      "organization_id": "~{\"classification\": \"legislature\"}",
+      "date": "2026-01-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:54:26Z"
-      }
+      "related_entities": []
     }
   ],
   "sponsorships": [

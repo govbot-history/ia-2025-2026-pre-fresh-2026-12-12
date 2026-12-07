@@ -19,7 +19,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Local Government. H.J. 02/17.",
+      "description": "Introduced, referred to Local Government.",
       "date": "2026-02-17",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

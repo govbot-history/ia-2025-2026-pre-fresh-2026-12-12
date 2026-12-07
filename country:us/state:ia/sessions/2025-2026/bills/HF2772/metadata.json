@@ -424,21 +424,6 @@
       "note": "Enrolled with Governor's Action",
       "links": [
         {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/attachments/HF2772.html",
-          "media_type": "text/html"
-        },
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/HF2772.pdf",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "Enrolled",
-      "links": [
-        {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/HF2772.html",
           "media_type": "text/html"
         },
@@ -489,7 +474,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8415",
@@ -500,7 +485,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8423",
@@ -511,7 +496,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8424",
@@ -522,7 +507,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8425",
@@ -533,7 +518,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8426",
@@ -544,7 +529,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8427",
@@ -555,7 +540,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Signed Enrolled Bill (PDF)",

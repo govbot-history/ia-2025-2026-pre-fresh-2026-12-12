@@ -57,24 +57,18 @@
     {
       "description": "Resolution adopted.",
       "date": "2026-01-12",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
         "passage"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:54:25Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Immediate message.",
       "date": "2026-01-12",
-      "organization_id": "~{\"classification\": \"upper\"}",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:54:25Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Message from House.",

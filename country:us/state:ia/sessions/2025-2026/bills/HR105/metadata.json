@@ -23,7 +23,7 @@
   ],
   "actions": [
     {
-      "description": "Resolution filed, laid over under Rule 25. H.J. 02/04.",
+      "description": "Resolution filed, laid over under Rule 25.",
       "date": "2026-02-04",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

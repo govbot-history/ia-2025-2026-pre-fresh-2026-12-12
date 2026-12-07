@@ -468,21 +468,6 @@
       "note": "Enrolled with Governor's Action",
       "links": [
         {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/attachments/HF189.html",
-          "media_type": "text/html"
-        },
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/HF189.pdf",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "Enrolled",
-      "links": [
-        {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/HF189.html",
           "media_type": "text/html"
         },
@@ -533,7 +518,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-1037",
@@ -544,7 +529,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-1072",
@@ -555,7 +540,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-1101",
@@ -566,7 +551,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-1105",
@@ -577,7 +562,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-1038",
@@ -588,7 +573,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-3171",
@@ -599,7 +584,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-3176",
@@ -610,7 +595,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-3187",
@@ -621,7 +606,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-1355",
@@ -632,7 +617,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Signed Enrolled Bill (PDF)",

@@ -11,7 +11,7 @@
     "children",
     "foster care",
     "health and human services department",
-    "salaries and wages"
+    "public assistance"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -22,7 +22,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Health and Human Services. H.J. 01/15.",
+      "description": "Introduced, referred to Health and Human Services.",
       "date": "2026-01-15",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

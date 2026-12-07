@@ -383,10 +383,6 @@
       "note": "Reprinted Marked Up",
       "links": [
         {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGRM/91/attachments/SF2263.html",
-          "media_type": "text/html"
-        },
-        {
           "url": "https://www.legis.iowa.gov/docs/publications/LGR/91/attachments/SF2263.html?layout=false",
           "media_type": "application/pdf"
         }
@@ -418,7 +414,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8290",
@@ -429,7 +425,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8321",
@@ -440,7 +436,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8366",
@@ -451,7 +447,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5191",
@@ -462,7 +458,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     }
   ],
   "documents": [],

@@ -8,8 +8,8 @@
   ],
   "subject": [
     "business assistance",
-    "executive branch",
-    "relief"
+    "business entities",
+    "departments of state government"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -20,7 +20,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Economic Growth and Technology. H.J. 01/15.",
+      "description": "Introduced, referred to Economic Growth and Technology.",
       "date": "2026-01-15",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

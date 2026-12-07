@@ -21,7 +21,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to State Government. H.J. 01/26.",
+      "description": "Introduced, referred to State Government.",
       "date": "2026-01-26",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

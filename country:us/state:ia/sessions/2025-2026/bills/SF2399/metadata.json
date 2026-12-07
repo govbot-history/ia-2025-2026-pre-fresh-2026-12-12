@@ -453,21 +453,6 @@
       "note": "Enrolled with Governor's Action",
       "links": [
         {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/attachments/SF2399.html",
-          "media_type": "text/html"
-        },
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/SF2399.pdf",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "Enrolled",
-      "links": [
-        {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SF2399.html",
           "media_type": "text/html"
         },
@@ -497,10 +482,6 @@
     {
       "note": "Reprinted Marked Up",
       "links": [
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGRM/91/attachments/SF2399.html",
-          "media_type": "text/html"
-        },
         {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/Attachments/SF2399_GovLetter.pdf?layout=false",
           "media_type": "application/pdf"
@@ -533,7 +514,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8128",
@@ -544,7 +525,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8149",
@@ -555,7 +536,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8146",
@@ -566,7 +547,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8148",
@@ -577,7 +558,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5068",
@@ -588,7 +569,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5161",
@@ -599,7 +580,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8317",
@@ -610,7 +591,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Signed Enrolled Bill (PDF)",

@@ -382,21 +382,6 @@
       "note": "Enrolled with Governor's Action",
       "links": [
         {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/attachments/HF969.html",
-          "media_type": "text/html"
-        },
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/HF969.pdf",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "Enrolled",
-      "links": [
-        {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/HF969.html",
           "media_type": "text/html"
         },
@@ -447,7 +432,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-1202",
@@ -458,7 +443,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-3063",
@@ -469,7 +454,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-1223",
@@ -480,7 +465,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Signed Enrolled Bill (PDF)",

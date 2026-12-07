@@ -25,7 +25,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, placed on calendar. H.J. 01/29.",
+      "description": "Introduced, placed on calendar.",
       "date": "2026-01-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

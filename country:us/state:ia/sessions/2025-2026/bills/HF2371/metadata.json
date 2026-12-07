@@ -19,7 +19,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Public Safety. H.J. 02/10.",
+      "description": "Introduced, referred to Public Safety.",
       "date": "2026-02-10",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

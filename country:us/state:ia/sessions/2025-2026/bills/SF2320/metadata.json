@@ -142,7 +142,7 @@
       }
     },
     {
-      "description": "Committee report, recommending passage. H.J. 03/11.",
+      "description": "Committee report, recommending passage.",
       "date": "2026-03-11",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -272,21 +272,6 @@
   "versions": [
     {
       "note": "Enrolled with Governor's Action",
-      "links": [
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/attachments/SF2320.html",
-          "media_type": "text/html"
-        },
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/SF2320.pdf",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "Enrolled",
       "links": [
         {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SF2320.html",

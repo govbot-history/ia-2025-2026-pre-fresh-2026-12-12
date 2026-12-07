@@ -8,7 +8,7 @@
   ],
   "subject": [
     "highways",
-    "vehicles"
+    "motor vehicles"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -19,7 +19,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Transportation. H.J. 01/14.",
+      "description": "Introduced, referred to Transportation.",
       "date": "2026-01-14",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

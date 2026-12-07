@@ -18,7 +18,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Natural Resources. H.J. 01/29.",
+      "description": "Introduced, referred to Natural Resources.",
       "date": "2026-01-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

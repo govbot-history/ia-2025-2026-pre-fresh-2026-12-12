@@ -8,10 +8,9 @@
   ],
   "subject": [
     "disasters",
-    "diseases",
     "emergency management",
-    "executive branch",
-    "public health disasters"
+    "public health disasters",
+    "religious organizations"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -22,7 +21,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Judiciary. H.J. 01/15.",
+      "description": "Introduced, referred to Judiciary.",
       "date": "2026-01-15",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

@@ -39,13 +39,10 @@
     },
     {
       "description": "Subcommittee: Driscoll, Bisignano, and Schultz.",
-      "date": "2026-02-10",
-      "organization_id": "~{\"classification\": \"legislature\"}",
+      "date": "2026-02-11",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:54:24Z"
-      }
+      "related_entities": []
     }
   ],
   "sponsorships": [

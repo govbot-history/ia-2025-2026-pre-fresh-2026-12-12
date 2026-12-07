@@ -428,10 +428,6 @@
       "note": "Reprinted Marked Up",
       "links": [
         {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGRM/91/attachments/SF2284.html",
-          "media_type": "text/html"
-        },
-        {
           "url": "https://www.legis.iowa.gov/docs/publications/LGR/91/attachments/SF2284.html?layout=false",
           "media_type": "application/pdf"
         }
@@ -463,7 +459,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5096",
@@ -474,7 +470,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8364",
@@ -485,7 +481,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8367",
@@ -496,7 +492,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8369",
@@ -507,7 +503,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5192",
@@ -518,7 +514,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5235",
@@ -529,7 +525,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5238",
@@ -540,7 +536,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5242",
@@ -551,7 +547,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8452",
@@ -562,7 +558,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     }
   ],
   "documents": [],

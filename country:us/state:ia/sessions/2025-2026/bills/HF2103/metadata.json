@@ -10,8 +10,7 @@
     "county government",
     "driving",
     "gravel",
-    "highways",
-    "jurisdiction",
+    "secondary roads",
     "speed limits"
   ],
   "abstracts": [],
@@ -23,7 +22,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Transportation. H.J. 01/15.",
+      "description": "Introduced, referred to Transportation.",
       "date": "2026-01-15",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

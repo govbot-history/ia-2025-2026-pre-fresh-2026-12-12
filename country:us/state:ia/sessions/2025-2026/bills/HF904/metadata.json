@@ -157,14 +157,11 @@
     {
       "description": "Committee report, recommending passage.",
       "date": "2025-04-01",
-      "organization_id": "~{\"classification\": \"legislature\"}",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "committee-passage"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:54:24Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Placed on calendar.",
@@ -238,7 +235,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     }
   ],
   "documents": [],

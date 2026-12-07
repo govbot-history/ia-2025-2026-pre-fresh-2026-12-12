@@ -26,15 +26,12 @@
     {
       "description": "Introduced, referred to Ways and Means.",
       "date": "2026-02-10",
-      "organization_id": "~{\"classification\": \"legislature\"}",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction",
         "referral-committee"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:54:25Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Subcommittee: Sweeney, Driscoll, and Quirmbach.",

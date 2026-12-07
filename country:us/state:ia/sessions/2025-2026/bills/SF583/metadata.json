@@ -201,21 +201,6 @@
       "note": "Enrolled with Governor's Action",
       "links": [
         {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/attachments/SF583.html",
-          "media_type": "text/html"
-        },
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/SF583.pdf",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "Enrolled",
-      "links": [
-        {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SF583.html",
           "media_type": "text/html"
         },
@@ -245,10 +230,6 @@
     {
       "note": "Reprinted Marked Up",
       "links": [
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGRM/91/attachments/SF583.html",
-          "media_type": "text/html"
-        },
         {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/Attachments/SF583_GovLetter.pdf?layout=false",
           "media_type": "application/pdf"
@@ -281,7 +262,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Signed Enrolled Bill (PDF)",

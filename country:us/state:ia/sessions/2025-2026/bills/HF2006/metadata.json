@@ -7,12 +7,9 @@
     "bill"
   ],
   "subject": [
-    "appropriations",
-    "fees",
-    "health",
     "health insurance",
-    "insurance",
-    "public employees"
+    "public employees",
+    "state employees"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -36,7 +33,7 @@
       }
     },
     {
-      "description": "Rereferred to State Government. H.J. 01/13.",
+      "description": "Rereferred to State Government.",
       "date": "2026-01-13",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],

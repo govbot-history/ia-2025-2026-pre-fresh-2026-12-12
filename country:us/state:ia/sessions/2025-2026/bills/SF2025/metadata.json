@@ -27,15 +27,12 @@
     {
       "description": "Introduced, referred to Transportation.",
       "date": "2026-01-12",
-      "organization_id": "~{\"classification\": \"legislature\"}",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
         "introduction",
         "referral-committee"
       ],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:54:24Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Subcommittee: Webster, Hardman, and Rozenboom.",

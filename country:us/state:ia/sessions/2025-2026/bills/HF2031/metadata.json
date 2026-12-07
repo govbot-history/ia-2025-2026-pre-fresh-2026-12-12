@@ -7,12 +7,6 @@
     "bill"
   ],
   "subject": [
-    "county government",
-    "court fees",
-    "emergency management",
-    "expenditures",
-    "fees",
-    "law enforcement",
     "law enforcement officers",
     "rights",
     "safety"
@@ -39,7 +33,7 @@
       }
     },
     {
-      "description": "Subcommittee: Gustoff, Gjerde and Hermanson. H.J. 01/13.",
+      "description": "Subcommittee: Gustoff, Gjerde and Hermanson.",
       "date": "2026-01-13",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],

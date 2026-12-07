@@ -20,7 +20,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Commerce. H.J. 01/27.",
+      "description": "Introduced, referred to Commerce.",
       "date": "2026-01-27",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

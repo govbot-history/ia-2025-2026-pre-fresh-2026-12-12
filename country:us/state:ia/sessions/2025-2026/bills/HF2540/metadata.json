@@ -11,7 +11,8 @@
     "computer science",
     "curricula",
     "education",
-    "schools"
+    "schools",
+    "teachers"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -22,7 +23,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, placed on calendar. H.J. 02/16.",
+      "description": "Introduced, placed on calendar.",
       "date": "2026-02-16",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

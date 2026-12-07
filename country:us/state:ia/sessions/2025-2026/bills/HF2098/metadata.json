@@ -8,9 +8,7 @@
   ],
   "subject": [
     "child abuse",
-    "juvenile justice",
     "newborn children",
-    "parental rights",
     "parents"
   ],
   "abstracts": [],
@@ -22,7 +20,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Judiciary. H.J. 01/15.",
+      "description": "Introduced, referred to Judiciary.",
       "date": "2026-01-15",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

@@ -37,13 +37,10 @@
     },
     {
       "description": "Subcommittee: Schultz, Blake, and Bousselot.",
-      "date": "2026-02-17",
-      "organization_id": "~{\"classification\": \"legislature\"}",
+      "date": "2026-02-18",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:54:23Z"
-      }
+      "related_entities": []
     }
   ],
   "sponsorships": [

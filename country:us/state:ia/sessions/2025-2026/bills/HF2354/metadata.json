@@ -18,7 +18,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Ways and Means. H.J. 02/09.",
+      "description": "Introduced, referred to Ways and Means.",
       "date": "2026-02-09",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

@@ -7,10 +7,8 @@
     "bill"
   ],
   "subject": [
-    "emergency management",
     "injuries",
-    "operating while intoxicated",
-    "safety"
+    "operating while intoxicated"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -21,7 +19,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Public Safety. H.J. 02/23.",
+      "description": "Introduced, referred to Public Safety.",
       "date": "2026-02-23",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

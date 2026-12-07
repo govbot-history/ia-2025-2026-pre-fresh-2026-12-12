@@ -23,7 +23,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Judiciary. H.J. 02/12.",
+      "description": "Introduced, referred to Judiciary.",
       "date": "2026-02-12",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

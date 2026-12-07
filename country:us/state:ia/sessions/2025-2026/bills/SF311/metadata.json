@@ -244,21 +244,6 @@
       "note": "Enrolled with Governor's Action",
       "links": [
         {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/attachments/SF311.html",
-          "media_type": "text/html"
-        },
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/SF311.pdf",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "Enrolled",
-      "links": [
-        {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SF311.html",
           "media_type": "text/html"
         },
@@ -288,10 +273,6 @@
     {
       "note": "Reprinted Marked Up",
       "links": [
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGRM/91/attachments/SF311.html",
-          "media_type": "text/html"
-        },
         {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/Attachments/SF311_GovLetter.pdf?layout=false",
           "media_type": "application/pdf"
@@ -324,7 +305,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-3022",
@@ -335,7 +316,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-1246",
@@ -346,7 +327,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Signed Enrolled Bill (PDF)",

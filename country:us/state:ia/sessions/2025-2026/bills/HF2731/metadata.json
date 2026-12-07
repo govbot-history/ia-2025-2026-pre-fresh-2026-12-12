@@ -7,10 +7,7 @@
     "bill"
   ],
   "subject": [
-    "budgets",
-    "health and human services department",
     "income",
-    "public assistance",
     "utilities"
   ],
   "abstracts": [],
@@ -22,7 +19,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Health and Human Services. H.J. 03/09.",
+      "description": "Introduced, referred to Health and Human Services.",
       "date": "2026-03-09",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

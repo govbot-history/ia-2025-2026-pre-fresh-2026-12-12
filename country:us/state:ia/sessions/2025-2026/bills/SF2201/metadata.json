@@ -414,21 +414,6 @@
       "note": "Enrolled with Governor's Action",
       "links": [
         {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/attachments/SF2201.html",
-          "media_type": "text/html"
-        },
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/SF2201.pdf",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "Enrolled",
-      "links": [
-        {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SF2201.html",
           "media_type": "text/html"
         },
@@ -458,10 +443,6 @@
     {
       "note": "Reprinted Marked Up",
       "links": [
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGRM/91/attachments/SF2201.html",
-          "media_type": "text/html"
-        },
         {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/Attachments/SF2201_GovLetter.pdf?layout=false",
           "media_type": "application/pdf"
@@ -494,7 +475,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8004",
@@ -505,7 +486,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8008",
@@ -516,7 +497,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8010",
@@ -527,7 +508,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8012",
@@ -538,7 +519,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5018",
@@ -549,7 +530,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Signed Enrolled Bill (PDF)",

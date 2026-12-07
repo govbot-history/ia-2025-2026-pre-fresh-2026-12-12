@@ -7,9 +7,11 @@
     "bill"
   ],
   "subject": [
-    "city government",
-    "cultural attractions",
-    "executive branch",
+    "capitol complex",
+    "education",
+    "monuments (commemoration)",
+    "public broadcasting",
+    "sales tax holiday",
     "task forces"
   ],
   "abstracts": [],
@@ -21,7 +23,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, placed on Ways and Means calendar. H.J. 04/13.",
+      "description": "Introduced, placed on Ways and Means calendar.",
       "date": "2026-04-13",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

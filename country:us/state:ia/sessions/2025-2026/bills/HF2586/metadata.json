@@ -19,7 +19,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Transportation. H.J. 02/18.",
+      "description": "Introduced, referred to Transportation.",
       "date": "2026-02-18",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

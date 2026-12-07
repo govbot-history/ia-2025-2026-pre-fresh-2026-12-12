@@ -7,7 +7,6 @@
     "bill"
   ],
   "subject": [
-    "appropriations",
     "community development",
     "finance",
     "home ownership",
@@ -22,7 +21,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Appropriations. H.J. 03/09.",
+      "description": "Introduced, referred to Appropriations.",
       "date": "2026-03-09",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

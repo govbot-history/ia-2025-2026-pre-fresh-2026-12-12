@@ -7,12 +7,8 @@
     "bill"
   ],
   "subject": [
-    "income",
     "income taxes",
-    "livestock",
-    "loans",
     "rural areas",
-    "schools",
     "student loans",
     "taxation",
     "veterinary medicine"
@@ -26,7 +22,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Ways and Means. H.J. 02/16.",
+      "description": "Introduced, referred to Ways and Means.",
       "date": "2026-02-16",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

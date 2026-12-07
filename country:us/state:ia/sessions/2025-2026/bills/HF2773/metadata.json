@@ -7,14 +7,11 @@
     "bill"
   ],
   "subject": [
-    "cable systems",
     "drainage",
-    "drainage districts",
     "easements",
     "fees",
     "fiberoptic networks",
-    "levee districts",
-    "soil and water conservation"
+    "levee districts"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -25,7 +22,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, placed on Ways and Means calendar. H.J. 04/15.",
+      "description": "Introduced, placed on Ways and Means calendar.",
       "date": "2026-04-15",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

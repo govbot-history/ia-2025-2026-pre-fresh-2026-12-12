@@ -20,7 +20,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Education. H.J. 01/21.",
+      "description": "Introduced, referred to Education.",
       "date": "2026-01-21",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -33,7 +33,7 @@
       }
     },
     {
-      "description": "Subcommittee: Fett, Hayes and Kurth. H.J. 01/21.",
+      "description": "Subcommittee: Fett, Hayes and Kurth.",
       "date": "2026-01-21",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],

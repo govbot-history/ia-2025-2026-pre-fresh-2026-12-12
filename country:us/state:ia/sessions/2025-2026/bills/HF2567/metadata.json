@@ -20,7 +20,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Appropriations. H.J. 02/17.",
+      "description": "Introduced, referred to Appropriations.",
       "date": "2026-02-17",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

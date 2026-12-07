@@ -233,10 +233,6 @@
       "note": "Reprinted Marked Up",
       "links": [
         {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGRM/91/attachments/SF2470.html",
-          "media_type": "text/html"
-        },
-        {
           "url": "https://www.legis.iowa.gov/docs/publications/LGR/91/attachments/SF2470.html?layout=false",
           "media_type": "application/pdf"
         }
@@ -268,7 +264,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5142",
@@ -279,7 +275,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     }
   ],
   "documents": [

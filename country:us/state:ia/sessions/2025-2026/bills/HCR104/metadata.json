@@ -66,12 +66,9 @@
     {
       "description": "Message from House.",
       "date": "2026-05-03",
-      "organization_id": "~{\"classification\": \"legislature\"}",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:54:23Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Resolution adopted.",

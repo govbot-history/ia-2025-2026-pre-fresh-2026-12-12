@@ -6,7 +6,13 @@
   "classification": [
     "bill"
   ],
-  "subject": [],
+  "subject": [
+    "artificial intelligence",
+    "curricula",
+    "education",
+    "technology",
+    "workforce development"
+  ],
   "abstracts": [],
   "other_titles": [],
   "other_identifiers": [
@@ -16,7 +22,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, placed on calendar. H.J. 02/16.",
+      "description": "Introduced, placed on calendar.",
       "date": "2026-02-16",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

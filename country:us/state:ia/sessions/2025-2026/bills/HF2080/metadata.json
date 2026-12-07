@@ -8,9 +8,9 @@
   ],
   "subject": [
     "labor and employment",
+    "public employees' retirement system",
     "retirement",
-    "school districts",
-    "schools"
+    "school districts"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -21,7 +21,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to State Government. H.J. 01/15.",
+      "description": "Introduced, referred to State Government.",
       "date": "2026-01-15",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

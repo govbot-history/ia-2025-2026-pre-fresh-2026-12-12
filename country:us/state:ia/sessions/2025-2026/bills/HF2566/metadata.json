@@ -7,11 +7,9 @@
     "bill"
   ],
   "subject": [
-    "city finance",
     "city government",
     "emergency medical care",
-    "fires and fire protection",
-    "rural areas"
+    "fires and fire protection"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -22,7 +20,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Ways and Means. H.J. 02/16.",
+      "description": "Introduced, referred to Ways and Means.",
       "date": "2026-02-16",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

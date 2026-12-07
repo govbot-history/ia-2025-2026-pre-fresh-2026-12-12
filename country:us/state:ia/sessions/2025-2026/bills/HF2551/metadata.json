@@ -9,7 +9,6 @@
   "subject": [
     "landlord and tenant",
     "manufactured homes",
-    "notices",
     "rental property",
     "residential landlord and tenant act",
     "trailer parks"
@@ -23,7 +22,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Commerce. H.J. 02/16.",
+      "description": "Introduced, referred to Commerce.",
       "date": "2026-02-16",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

@@ -7,7 +7,6 @@
     "bill"
   ],
   "subject": [
-    "alcohol",
     "alcoholic beverages",
     "retail",
     "wineries"
@@ -21,7 +20,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, placed on calendar. H.J. 02/19.",
+      "description": "Introduced, placed on calendar.",
       "date": "2026-02-19",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

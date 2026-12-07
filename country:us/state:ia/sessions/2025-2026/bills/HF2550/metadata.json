@@ -10,6 +10,7 @@
     "business assistance",
     "economic development authority",
     "education",
+    "nuclear energy",
     "utilities"
   ],
   "abstracts": [],
@@ -21,7 +22,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Commerce. H.J. 02/16.",
+      "description": "Introduced, referred to Commerce.",
       "date": "2026-02-16",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

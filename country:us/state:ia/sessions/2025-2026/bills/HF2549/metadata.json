@@ -7,11 +7,9 @@
     "bill"
   ],
   "subject": [
-    "audits",
     "buildings",
-    "executive branch",
     "insulation",
-    "seat of government"
+    "state property"
   ],
   "abstracts": [],
   "other_titles": [],
@@ -22,7 +20,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Commerce. H.J. 02/16.",
+      "description": "Introduced, referred to Commerce.",
       "date": "2026-02-16",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

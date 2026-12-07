@@ -7,11 +7,9 @@
     "bill"
   ],
   "subject": [
-    "fees",
     "license plates",
     "military",
     "motor vehicle registration",
-    "motor vehicles",
     "nonprofit entities",
     "veterans affairs"
   ],
@@ -24,7 +22,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Transportation. H.J. 01/21.",
+      "description": "Introduced, referred to Transportation.",
       "date": "2026-01-21",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

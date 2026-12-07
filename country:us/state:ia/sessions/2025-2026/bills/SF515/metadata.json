@@ -191,10 +191,6 @@
       "note": "Reprinted Marked Up",
       "links": [
         {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGRM/91/attachments/SF515.html",
-          "media_type": "text/html"
-        },
-        {
           "url": "https://www.legis.iowa.gov/docs/publications/LGR/91/attachments/SF515.html?layout=false",
           "media_type": "application/pdf"
         }
@@ -226,7 +222,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-3092",
@@ -237,7 +233,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-3087",
@@ -248,7 +244,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     }
   ],
   "documents": [],

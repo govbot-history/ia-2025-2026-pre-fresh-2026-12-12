@@ -7,7 +7,9 @@
     "bill"
   ],
   "subject": [
+    "electricity",
     "fees",
+    "gas utilities",
     "moratoriums",
     "utilities"
   ],
@@ -20,7 +22,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Commerce. H.J. 03/09.",
+      "description": "Introduced, referred to Commerce.",
       "date": "2026-03-09",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

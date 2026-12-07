@@ -20,7 +20,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, placed on Ways and Means calendar. H.J. 04/29.",
+      "description": "Introduced, placed on Ways and Means calendar.",
       "date": "2026-04-29",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

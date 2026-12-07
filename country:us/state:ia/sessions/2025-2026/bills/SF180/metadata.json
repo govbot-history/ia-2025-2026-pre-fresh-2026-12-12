@@ -79,13 +79,10 @@
     },
     {
       "description": "Placed on calendar.",
-      "date": "2025-03-04",
+      "date": "2025-03-05",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:54:25Z"
-      }
+      "related_entities": []
     },
     {
       "description": "Passed Senate, yeas 32, nays 15.",

@@ -21,7 +21,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Education. H.J. 02/04.",
+      "description": "Introduced, referred to Education.",
       "date": "2026-02-04",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

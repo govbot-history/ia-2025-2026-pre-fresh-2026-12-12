@@ -22,7 +22,7 @@
   ],
   "actions": [
     {
-      "description": "Resolution filed, laid over under Rule 25. H.J. 04/06.",
+      "description": "Resolution filed, laid over under Rule 25.",
       "date": "2026-04-06",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [
@@ -34,7 +34,7 @@
       }
     },
     {
-      "description": "Unanimous consent for immediate consideration. H.J. 04/06.",
+      "description": "Unanimous consent for immediate consideration.",
       "date": "2026-04-06",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
@@ -44,7 +44,7 @@
       }
     },
     {
-      "description": "Resolution adopted. H.J. 04/06.",
+      "description": "Resolution adopted.",
       "date": "2026-04-06",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

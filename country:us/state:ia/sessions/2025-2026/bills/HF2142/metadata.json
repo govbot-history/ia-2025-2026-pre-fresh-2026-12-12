@@ -7,7 +7,6 @@
     "bill"
   ],
   "subject": [
-    "claims",
     "medical assistance",
     "medical care",
     "public assistance"
@@ -21,7 +20,7 @@
   ],
   "actions": [
     {
-      "description": "Introduced, referred to Health and Human Services. H.J. 01/21.",
+      "description": "Introduced, referred to Health and Human Services.",
       "date": "2026-01-21",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

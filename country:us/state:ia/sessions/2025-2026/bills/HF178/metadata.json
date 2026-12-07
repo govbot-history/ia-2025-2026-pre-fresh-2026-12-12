@@ -161,14 +161,11 @@
       }
     },
     {
-      "description": "Placed on calendar.",
-      "date": "2025-04-01",
-      "organization_id": "~{\"classification\": \"legislature\"}",
+      "description": "Placed on calendar under unfinished business.",
+      "date": "2026-03-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:54:23Z"
-      }
+      "related_entities": []
     }
   ],
   "sponsorships": [
@@ -207,7 +204,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     }
   ],
   "documents": [

@@ -74,10 +74,12 @@
       }
     },
     {
-      "description": "Amendments S-5072 filed.",
+      "description": "Amendment S-5072 filed.",
       "date": "2026-03-05",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "amendment-introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-09T06:56:29Z"
@@ -107,10 +109,12 @@
       }
     },
     {
-      "description": "Amendments S-5070 filed.",
+      "description": "Amendment S-5070 filed.",
       "date": "2026-03-05",
       "organization_id": "~{\"classification\": \"upper\"}",
-      "classification": [],
+      "classification": [
+        "amendment-introduction"
+      ],
       "related_entities": [],
       "_processing": {
         "log_file_created": "2026-08-09T06:56:29Z"
@@ -227,7 +231,7 @@
       }
     },
     {
-      "description": "Subcommittee Meeting: 04/07/2026 12:30PM RM 304.",
+      "description": "Subcommittee Meeting: [].",
       "date": "2026-04-02",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
@@ -569,21 +573,6 @@
       "note": "Enrolled with Governor's Action",
       "links": [
         {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/attachments/SF2168.html",
-          "media_type": "text/html"
-        },
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGEG/91/SF2168.pdf",
-          "media_type": "application/pdf"
-        }
-      ],
-      "date": "",
-      "classification": ""
-    },
-    {
-      "note": "Enrolled",
-      "links": [
-        {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/attachments/SF2168.html",
           "media_type": "text/html"
         },
@@ -613,10 +602,6 @@
     {
       "note": "Reprinted Marked Up",
       "links": [
-        {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGRM/91/attachments/SF2168.html",
-          "media_type": "text/html"
-        },
         {
           "url": "https://www.legis.iowa.gov/docs/publications/LGE/91/Attachments/SF2168_GovLetter.pdf?layout=false",
           "media_type": "application/pdf"
@@ -649,7 +634,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5071",
@@ -660,7 +645,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5070",
@@ -671,7 +656,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5073",
@@ -682,7 +667,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8344",
@@ -693,7 +678,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8363",
@@ -704,7 +689,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5187",
@@ -715,7 +700,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5233",
@@ -726,7 +711,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-5241",
@@ -737,7 +722,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-8453",
@@ -748,7 +733,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Signed Enrolled Bill (PDF)",

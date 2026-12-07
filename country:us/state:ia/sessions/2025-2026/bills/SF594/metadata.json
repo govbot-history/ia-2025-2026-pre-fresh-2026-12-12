@@ -139,9 +139,9 @@
       }
     },
     {
-      "description": "Subcommittee Meeting: 03/31/2025 12:30PM House Lounge.",
+      "description": "Subcommittee reassigned: Blom, Latham and McBurney.",
       "date": "2025-03-31",
-      "organization_id": "~{\"classification\": \"legislature\"}",
+      "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
@@ -149,9 +149,9 @@
       }
     },
     {
-      "description": "Subcommittee reassigned: Blom, Latham and McBurney.",
+      "description": "Subcommittee Meeting: [].",
       "date": "2025-03-31",
-      "organization_id": "~{\"classification\": \"lower\"}",
+      "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
       "related_entities": [],
       "_processing": {
@@ -254,10 +254,6 @@
       "note": "Reprinted Marked Up",
       "links": [
         {
-          "url": "https://www.legis.iowa.gov/docs/publications/LGRM/91/attachments/SF594.html",
-          "media_type": "text/html"
-        },
-        {
           "url": "https://www.legis.iowa.gov/docs/publications/LGR/91/attachments/SF594.html?layout=false",
           "media_type": "application/pdf"
         }
@@ -289,7 +285,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     }
   ],
   "documents": [],

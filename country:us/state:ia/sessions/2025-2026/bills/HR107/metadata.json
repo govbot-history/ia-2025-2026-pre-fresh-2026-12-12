@@ -8,7 +8,6 @@
   ],
   "subject": [
     "career and technical education",
-    "curricula",
     "resolutions",
     "resolutions-honorary"
   ],
@@ -21,7 +20,7 @@
   ],
   "actions": [
     {
-      "description": "Resolution filed, laid over under Rule 25. H.J. 02/19.",
+      "description": "Resolution filed, laid over under Rule 25.",
       "date": "2026-02-19",
       "organization_id": "~{\"classification\": \"lower\"}",
       "classification": [

@@ -150,7 +150,7 @@
       }
     },
     {
-      "description": "Subcommittee Meeting: 04/01/2025 1:00PM Room 217 Conference Room.",
+      "description": "Subcommittee Meeting: [].",
       "date": "2025-03-31",
       "organization_id": "~{\"classification\": \"legislature\"}",
       "classification": [],
@@ -216,14 +216,11 @@
       }
     },
     {
-      "description": "Placed on calendar.",
-      "date": "2025-04-07",
-      "organization_id": "~{\"classification\": \"legislature\"}",
+      "description": "Placed on calendar under unfinished business.",
+      "date": "2026-03-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [],
-      "related_entities": [],
-      "_processing": {
-        "log_file_created": "2026-07-21T18:54:24Z"
-      }
+      "related_entities": []
     }
   ],
   "sponsorships": [
@@ -277,7 +274,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment H-1141",
@@ -288,7 +285,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     },
     {
       "note": "Amendment S-3072",
@@ -299,7 +296,7 @@
         }
       ],
       "date": "",
-      "classification": ""
+      "classification": "amendment"
     }
   ],
   "documents": [
