@@ -116,6 +116,66 @@
       "_processing": {
         "log_file_created": "2026-12-07T17:36:35Z"
       }
+    },
+    {
+      "description": "Immediate message. H.J. 12/10.",
+      "date": "2026-12-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:34:32Z"
+      }
+    },
+    {
+      "description": "Message from House.",
+      "date": "2026-12-10",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:34:32Z"
+      }
+    },
+    {
+      "description": "Immediate message. H.J. 12/10.",
+      "date": "2026-12-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:34:32Z"
+      }
+    },
+    {
+      "description": "Message from House.",
+      "date": "2026-12-10",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:34:32Z"
+      }
+    },
+    {
+      "description": "Immediate message. H.J. 12/10.",
+      "date": "2026-12-10",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:34:32Z"
+      }
+    },
+    {
+      "description": "Message from House.",
+      "date": "2026-12-10",
+      "organization_id": "~{\"classification\": \"legislature\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-12-10T21:34:32Z"
+      }
     }
   ],
   "sponsorships": [
@@ -162,7 +222,7 @@
     "division_id": "ocd-division/country:us/state:ia"
   },
   "_processing": {
-    "logs_latest_update": "2026-12-07T17:36:35Z",
+    "logs_latest_update": "2026-12-10T21:34:32Z",
     "text_extraction_latest_update": "2026-12-07T17:37:39.981781Z"
   }
 }
