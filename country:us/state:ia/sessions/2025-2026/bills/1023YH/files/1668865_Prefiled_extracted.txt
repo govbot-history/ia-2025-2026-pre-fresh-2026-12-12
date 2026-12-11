@@ -1,0 +1,50 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FILE _____
+BY COLLINS
+A BILL FOR
+1 An Act relating to prohibited activities of certain registered
+2 sex offenders, and making penalties applicable.
+3 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1023YH (2) 92
+rr/ns
+
+H.F. _____
+1 Section 1. Section 692A.113, subsection 1, Code 2027, is
+2 amended by adding the following new paragraph:
+3 NEW PARAGRAPH. i. (1) Engage in electronic communication
+4 with a minor, unless the offender is a parent or guardian of the
+5 minor.
+6 (2) Engage in electronic communication with a law enforcement
+7 officer or agent posing as a minor.
+8 EXPLANATION
+9 The inclusion of this explanation does not constitute agreement with
+10 the explanation’s substance by the members of the general assembly.
+11 This bill prohibits registered sex offenders who have been
+12 convicted of a sex offense against a person under 18 years of age
+13 (minor) from communicating electronically with a minor, unless
+14 the offender is the minor’s parent or guardian, or with a law
+15 enforcement officer or agent posing as a minor.
+16 A violation of Code section 692A.113 is an aggravated
+17 misdemeanor for a first offense and a class “D” felony for a
+18 second or subsequent offense. A conviction for an aggravated
+19 offense against a minor, a sex offense against a minor, or
+20 a sexually violent offense committed while in violation of
+21 Code section 692A.113 is a class “C” felony in addition to
+22 other penalties provided by law. An aggravated misdemeanor is
+23 punishable by confinement for no more than two years and a fine
+24 of at least $855 but not more than $8,540. A class “D” felony is
+25 punishable by confinement for no more than five years and a fine
+26 of at least $1,025 but not more than $10,245. A class “C” felony
+27 is punishable by confinement for no more than 10 years and a fine
+28 of at least $1,370 but not more than $13,660.
+LSB 1023YH (2) 92
+-1- rr/ns 1/1

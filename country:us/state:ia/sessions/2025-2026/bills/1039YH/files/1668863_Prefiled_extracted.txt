@@ -1,0 +1,30 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FILE _____
+BY COLLINS
+A BILL FOR
+1 An Act relating to public notice of political party precinct
+2 caucuses.
+3 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1039YH (1) 92
+ss/ns
+
+H.F. _____
+1 Section 1. REPEAL. Section 43.92, Code 2027, is repealed.
+2 EXPLANATION
+3 The inclusion of this explanation does not constitute agreement with
+4 the explanation’s substance by the members of the general assembly.
+5 This bill strikes a requirement that the date, time, and place
+6 of each precinct caucus of a political party be published at
+7 least twice in at least one newspaper of general circulation in
+8 the precinct.
+LSB 1039YH (1) 92
+-1- ss/ns 1/1

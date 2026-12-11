@@ -1,0 +1,63 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FILE _____
+BY COLLINS
+A BILL FOR
+1 An Act requiring the board of educational examiners to establish
+2 an alternative pathway for individuals seeking fine arts
+3 teaching endorsements.
+4 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1089YH (2) 92
+jda/ko
+
+H.F. _____
+1 Section 1. Section 256.146, Code 2027, is amended by adding
+2 the following new subsection:
+3 NEW SUBSECTION. 32. a. Adopt rules pursuant to chapter 17A
+4 establishing an alternative pathway for individuals seeking fine
+5 arts teaching endorsements, including endorsements related to
+6 music, art, theater, and other related areas.
+7 b. The alternative pathway established pursuant to paragraph
+8 “a” must allow individuals who have demonstrated or attained any
+9 of the following in a fine arts field to qualify for a fine arts
+10 teaching endorsement:
+11 (1) Professional experience.
+12 (2) Industry credentials.
+13 (3) A master’s or doctoral degree.
+14 c. The rules adopted pursuant to paragraph “a” must establish
+15 all of the following:
+16 (1) Eligibility requirements for a fine arts teaching
+17 endorsement.
+18 (2) Verification requirements related to an individual’s
+19 professional experience or industry credentials.
+20 (3) Requirements related to supervision and mentoring to
+21 ensure instructional quality and student safety.
+22 EXPLANATION
+23 The inclusion of this explanation does not constitute agreement with
+24 the explanation’s substance by the members of the general assembly.
+25 This bill requires the board of educational examiners
+26 (BOEE) to adopt rules establishing an alternative pathway for
+27 individuals seeking fine arts teaching endorsements. The
+28 alternative pathway must allow individuals who have demonstrated
+29 or attained professional experience, industry credentials, or a
+30 master’s or doctoral degree, in a fine arts field, to qualify for
+31 a fine arts teaching endorsement. The rules adopted by the BOEE
+32 must establish eligibility requirements for a fine arts teaching
+33 endorsement, verification requirements related to an individual’s
+34 professional experience or industry credentials, and requirements
+35 related to supervision and mentoring to ensure instructional
+LSB 1089YH (2) 92
+-1- jda/ko 1/2
+
+H.F. _____
+1 quality and student safety.
+LSB 1089YH (2) 92
+-2- jda/ko 2/2

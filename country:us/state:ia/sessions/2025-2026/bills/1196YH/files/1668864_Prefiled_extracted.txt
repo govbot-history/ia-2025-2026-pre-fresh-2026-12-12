@@ -1,0 +1,52 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FILE _____
+BY COLLINS
+A BILL FOR
+1 An Act relating to participation in extracurricular
+2 interscholastic athletic contests or competitions by students
+3 enrolled in grade six and including effective date provisions.
+4 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1196YH (1) 92
+mb/jh
+
+H.F. _____
+1 Section 1. Section 256.7, Code 2027, is amended by adding the
+2 following new subsection:
+3 NEW SUBSECTION. 37. Adopt rules allowing students enrolled
+4 in grade six to participate in any extracurricular
+5 interscholastic athletic contest or competition that is provided
+6 by a school district, nonpublic school, or charter school on
+7 the same basis as students who are enrolled in grades seven and
+8 eight.
+9 Sec. 2. EMERGENCY RULES. The state board of education shall
+10 adopt emergency rules under section 17A.4, subsection 3, and
+11 section 17A.5, subsection 2, paragraph “b”, to implement the
+12 provisions of this Act and the rules shall be effective no later
+13 than August 1, 2027. Any rules adopted in accordance with this
+14 section shall also be published as a notice of intended action as
+15 provided in section 17A.4.
+16 Sec. 3. EFFECTIVE DATE. This Act, being deemed of immediate
+17 importance, takes effect upon enactment.
+18 EXPLANATION
+19 The inclusion of this explanation does not constitute agreement with
+20 the explanation’s substance by the members of the general assembly.
+21 This bill relates to participation in extracurricular
+22 interscholastic athletic contests or competitions by students
+23 enrolled in grade six. The bill requires school districts,
+24 nonpublic schools, and charter schools to allow students
+25 enrolled in grade six to participate in any extracurricular
+26 interscholastic athletic contest or competition that is provided
+27 to students enrolled in grades seven and eight. The bill
+28 requires the state board of education to adopt emergency rules
+29 to implement the bill. The bill takes effect upon enactment.
+LSB 1196YH (1) 92
+-1- mb/jh 1/1

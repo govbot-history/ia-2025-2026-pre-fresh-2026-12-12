@@ -1,0 +1,46 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FILE _____
+BY COLLINS
+A BILL FOR
+1 An Act relating to applications to modify sex offender
+2 registration requirements by offenders required to register
+3 for life.
+4 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1138YH (3) 92
+kh/ns
+
+H.F. _____
+1 Section 1. Section 692A.128, subsection 1, Code 2027, is
+2 amended to read as follows:
+3 1. A Except for a sex offender required to register for
+4 life pursuant to section 692A.106, a sex offender may file an
+5 application in district court seeking to modify the registration
+6 requirements under this chapter.
+7 EXPLANATION
+8 The inclusion of this explanation does not constitute agreement with
+9 the explanation’s substance by the members of the general assembly.
+10 Under current law, certain sex offenders are required to
+11 register as a sex offender for life, including a sex offender
+12 sentenced to a special life sentence under Code section 903B.1,
+13 a sex offender with a second or subsequent conviction that
+14 requires a second registration, a sex offender with a conviction
+15 for an aggravated offense, a sex offender that has previously
+16 been convicted of one or more offenses that would have required
+17 registration, or a sex offender convicted of an offense which
+18 would qualify the offender as a sexually violent predator under
+19 federal law (Code section 692A.106). Sex offenses are not
+20 eligible for expungement under Code section 901C.3.
+21 This bill specifies that a sex offender required to register
+22 for life is not authorized to file an application in district
+23 court seeking to modify the offender’s registration requirements.
+LSB 1138YH (3) 92
+-1- kh/ns 1/1

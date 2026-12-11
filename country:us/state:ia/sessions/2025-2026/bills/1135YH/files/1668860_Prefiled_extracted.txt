@@ -1,0 +1,89 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FILE _____
+BY COLLINS
+A BILL FOR
+1 An Act relating to substitute authorizations issued by the board
+2 of educational examiners.
+3 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1135YH (5) 92
+jda/ko
+
+H.F. _____
+1 Section 1. Section 256.165, subsection 4, Code 2027, is
+2 amended to read as follows:
+3 4. a . The board shall issue a substitute authorization
+4 that allows an individual to An individual who holds a valid
+5 substitute authorization issued by the board may substitute
+6 in grades prekindergarten through twelve for no more than ten
+7 consecutive days in a thirty-day period in one job assignment for
+8 a regularly assigned teacher who is absent, except in the driver
+9 education classroom.
+10 b. ( 1) A school district administrator may file a written
+11 request with the board for an extension of the ten-day limit
+12 in one job assignment in a thirty-day period o n the basis of
+13 documented need and benefit to the instructional program.
+14 (2) The executive director of the board or the executive
+15 director’s designee shall review the request and provide a
+16 written decision either approving or denying the request. A
+17 substitute teacher authorization shall require not less than
+18 the successful completion of approve the request if all of the
+19 following requirements are satisfied:
+20 (a) The school district administrator has filed the written
+21 request with the board on the basis of a documented staffing need
+22 and benefit to the instructional program.
+23 (b) The individual has received at least one positive
+24 performance evaluation from a school district administrator
+25 during the initial ten-day period in the job assignment.
+26 (c) The school district has demonstrated to the board that
+27 the school district has made reasonable but unsuccessful efforts
+28 to secure a fully licensed teacher to fill the job assignment.
+29 c. T he board shall not issue a substitute teacher
+30 authorization unless the applicant has completed an associate
+31 degree or not less than sixty undergraduate semester hours, or
+32 the equivalent, from a college or university accredited by an
+33 institutional accrediting agency recognized by the United States
+34 department of education.
+35 EXPLANATION
+LSB 1135YH (5) 92
+-1- jda/ko 1/2
+
+H.F. _____
+1 The inclusion of this explanation does not constitute agreement with
+2 the explanation’s substance by the members of the general assembly.
+3 This bill relates to substitute authorizations issued by the
+4 board of educational examiners (BOEE).
+5 Current Code section 256.165(4) provides that an individual
+6 with a substitute authorization may substitute in prekindergarten
+7 through grade 12 for no more than 10 consecutive days in a
+8 30-day period in one job assignment for a teacher who is absent,
+9 and a school district administrator may file a written request
+10 with the BOEE for an extension of the 10-day limit in one job
+11 assignment in a 30-day period on the basis of documented need
+12 and benefit to the instructional program. The executive director
+13 of the BOEE is required to review the request and provide a
+14 written decision either approving or denying the request. The
+15 bill authorizes a school district administrator to file a written
+16 request with the BOEE for an extension of the 10-day limit.
+17 The bill requires the executive director of the BOEE to approve
+18 the request if the school district administrator has filed the
+19 request with the BOEE on the basis of a documented staffing
+20 need and benefit to the instructional program, the individual
+21 has received at least one positive performance evaluation from
+22 a school district administrator during the initial 10-day period
+23 in the job assignment, and the school district has demonstrated
+24 to the BOEE that the school district has made reasonable but
+25 unsuccessful efforts to secure a fully licensed teacher to fill
+26 the job assignment.
+27 The bill makes other nonsubstantive, stylistic changes to Code
+28 section 256.165(4).
+LSB 1135YH (5) 92
+-2- jda/ko 2/2

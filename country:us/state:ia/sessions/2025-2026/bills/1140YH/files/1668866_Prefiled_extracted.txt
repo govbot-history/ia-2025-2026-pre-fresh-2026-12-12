@@ -1,0 +1,121 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FILE _____
+BY COLLINS
+A BILL FOR
+1 An Act relating to initial appearances and bond schedule amounts
+2 for new felony charges against a person on felony probation or
+3 parole.
+4 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1140YH (3) 92
+kh/ns
+
+H.F. _____
+1 Section 1. Section 804.21, subsection 1, Code 2027, is
+2 amended to read as follows:
+3 1. A person arrested in obedience to a warrant shall be taken
+4 without unnecessary delay before the nearest or most accessible
+5 magistrate. The officer shall at the same time deliver to the
+6 magistrate the warrant with the officer’s return endorsed on i t
+7 the warrant and subscribed by the officer with the officer’s
+8 official title. However, this section, and sections 804.22
+9 and 804.23, do not preclude the release of an arrested person
+10 within the period of time the person would otherwise remain
+11 incarcerated while waiting to be taken before a magistrate if
+12 the release is pursuant to pretrial release guidelines or a bond
+13 schedule promulgated by the judicial council, unless the person
+14 is charged with manufacture, delivery, possession with intent
+15 to manufacture or deliver, or distribution of methamphetamine,
+16 or unless the person is charged with a felony and is at the
+17 time of the arrest on probation or parole, in lieu of or as a
+18 result of a sentence of incarceration imposed upon conviction of
+19 a felony, and subject to supervision by the judicial district
+20 department of correctional services. If, however, a person is
+21 released pursuant to pretrial release guidelines, a magistrate
+22 must, within twenty-four hours of the release, or as soon as
+23 practicable on the next subsequent working day of the court,
+24 either approve in writing of the release, or disapprove of the
+25 release and issue a warrant for the person’s arrest.
+26 Sec. 2. Section 804.21, subsection 5, Code 2027, is amended
+27 by adding the following new paragraph:
+28 NEW PARAGRAPH. c. In addition to the bond levels contained
+29 within the bond schedule, the bond schedule must provide for
+30 additional amounts for a bailable defendant charged with a felony
+31 who at the time of the arrest is on probation or parole, in
+32 lieu of or as a result of a sentence of incarceration imposed
+33 upon conviction of another felony, and subject to supervision
+34 by the judicial district department of correctional services, as
+35 follows:
+LSB 1140YH (3) 92
+-1- kh/ns 1/3
+
+H.F. _____
+1 (1) If the defendant is charged with a class “A” felony, one
+2 hundred thousand dollars.
+3 (2) If the defendant is charged with a class “B” felony,
+4 fifty thousand dollars.
+5 (3) If the defendant is charged with a class “C” felony,
+6 twenty-five thousand dollars.
+7 (4) If the defendant is charged with a class “D” felony, ten
+8 thousand dollars.
+9 Sec. 3. Section 804.22, subsection 2, paragraph b, Code 2027,
+10 is amended to read as follows:
+11 b. This section and the rules of criminal procedure do not
+12 affect the provisions of chapter 805 authorizing the release of a
+13 person on citation or bail prior to initial appearance, unless
+14 the person is charged with manufacture, delivery, possession
+15 with intent to manufacture or deliver, or distribution of
+16 methamphetamine, or unless the person is charged with a felony
+17 and is at the time of the arrest on probation or parole, in
+18 lieu of or as a result of a sentence of incarceration imposed
+19 upon conviction of a felony, and subject to supervision by
+20 the judicial district department of correctional services . The
+21 initial appearance of a person so released shall be scheduled for
+22 a time not more than thirty days after the date of release.
+23 EXPLANATION
+24 The inclusion of this explanation does not constitute agreement with
+25 the explanation’s substance by the members of the general assembly.
+26 Current law allows a person arrested with or without a
+27 warrant to be released within the period of time the person
+28 would otherwise remain incarcerated while waiting to be taken
+29 before a magistrate if the release is pursuant to pretrial
+30 release guidelines or a bond schedule promulgated by the judicial
+31 council, unless the person is charged with manufacture, delivery,
+32 possession with intent to manufacture or deliver, or distribution
+33 of methamphetamine. All defendants are bailable both before and
+34 after conviction with exceptions set forth under Code section
+35 811.1 (bail and bail restrictions). If the court requires an
+LSB 1140YH (3) 92
+-2- kh/ns 2/3
+
+H.F. _____
+1 appearance bond, current law requires deposit of bond in full to
+2 secure release.
+3 This bill requires a person arrested with or without a warrant
+4 and charged with a felony who is at the time of the arrest on
+5 probation or parole, in lieu of or as a result of a sentence of
+6 incarceration imposed upon conviction of a felony, and subject to
+7 supervision by the judicial district department of correctional
+8 services, to have an initial appearance before a magistrate prior
+9 to release pursuant to pretrial release guidelines or a bond
+10 schedule promulgated by the judicial council.
+11 Current law requires the judicial council to promulgate bond
+12 levels to be contained within a bond schedule for the release
+13 of an arrested person. The bill requires the bond schedule to
+14 provide for additional amounts for a bailable defendant who was,
+15 at the time of the arrest, on probation or parole for another
+16 felony, in the amount of $100,000 if the defendant is charged
+17 with a class “A” felony, $50,000 if the defendant is charged with
+18 a class “B” felony, $25,000 if the defendant is charged with a
+19 class “C” felony, or $10,000 if the defendant is charged with a
+20 class “D” felony.
+LSB 1140YH (3) 92
+-3- kh/ns 3/3

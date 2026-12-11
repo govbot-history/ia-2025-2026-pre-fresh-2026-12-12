@@ -1,0 +1,40 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FILE _____
+BY COLLINS
+A BILL FOR
+1 An Act relating to deer hunting licenses for disabled veterans.
+2 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1052YH (3) 92
+sb/js
+
+H.F. _____
+1 Section 1. Section 483A.8D, subsection 1, Code 2027, is
+2 amended to read as follows:
+3 1. A disabled veteran who is a resident may be issued one
+4 any sex deer hunting license to hunt deer during any established
+5 firearm deer hunting season using the method of take authorized
+6 for the season being hunted. A person who applies for a license
+7 pursuant to this section shall complete a form, as required by
+8 rule, that provides proof of the person’s resident and disability
+9 status.
+10 EXPLANATION
+11 The inclusion of this explanation does not constitute agreement with
+12 the explanation’s substance by the members of the general assembly.
+13 Under current law, a disabled veteran who is a resident may
+14 be issued one any sex deer hunting license to hunt deer during
+15 any established firearm deer hunting season using the method of
+16 take authorized for the season being hunted. This bill removes
+17 the firearm qualifier, allowing the hunting license to be used
+18 during any established deer hunting season with the method of
+19 take authorized for the season being hunted.
+LSB 1052YH (3) 92
+-1- sb/js 1/1

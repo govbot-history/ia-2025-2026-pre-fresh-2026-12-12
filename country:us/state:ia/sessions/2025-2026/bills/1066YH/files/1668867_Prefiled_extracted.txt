@@ -1,0 +1,152 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FILE _____
+BY COLLINS
+A BILL FOR
+1 An Act providing for supplementary weighting for school
+2 districts that share information technology specialists,
+3 career and technical education instructors, and school and
+4 career specialists, and modifying provisions relating to
+5 supplementary weighting for school resource officers.
+6 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1066YH (4) 92
+mb/md
+
+H.F. _____
+1 Section 1. Section 257.11, subsection 5, paragraph a,
+2 subparagraph (1), Code 2027, is amended to read as follows:
+3 (1) In order to provide additional funding to increase
+4 student opportunities and redirect more resources to student
+5 programming for school districts that share operational
+6 functions, a district that shares with a political subdivision
+7 one or more operational functions of a curriculum director,
+8 master social worker, independent social worker, information
+9 technology specialist, work-based learning coordinator, special
+10 education director, c areer and technical education instructor,
+11 mental health professional who holds a statement of recognition
+12 issued by the board of educational examiners, college and
+13 career transition counselor or coordinator, school and career
+14 specialist, school resource officer, or school counselor, or one
+15 or more operational functions in the areas of superintendent
+16 management, business management, human resources, transportation,
+17 or operation and maintenance for at least twenty percent of
+18 the school year shall be assigned a supplementary weighting
+19 for each shared operational function. A school district that
+20 shares an operational function in the area of superintendent
+21 management shall be assigned a supplementary weighting of nine
+22 pupils for the function. A school district that shares an
+23 operational function in the area of business management, human
+24 resources, transportation, or operation and maintenance, or a
+25 school district that shares the operational functions of a school
+26 resource officer shall be assigned a supplementary weighting of
+27 five pupils for the function. A school district that shares the
+28 operational functions of a curriculum director; a master social
+29 worker or an independent social worker licensed under chapters
+30 147 and 154C; an information technology specialist; a work-based
+31 learning coordinator; a special education director; a career
+32 and technical education instructor; a mental health professional
+33 who holds a statement of recognition issued by the board of
+34 educational examiners; a college and career transition counselor
+35 or coordinator; a school r esource officer and career specialist;
+LSB 1066YH (4) 92
+-1- mb/md 1/4
+
+H.F. _____
+1 or a school counselor shall be assigned a supplementary weighting
+2 of three pupils for the function. The additional weighting
+3 shall be assigned for each discrete operational function shared.
+4 However, a school district may receive the additional weighting
+5 under this subsection for sharing the services of an individual
+6 with a political subdivision or another school district even
+7 if the type of operational function performed by the individual
+8 for the school district and the type of operational function
+9 performed by the individual for the political subdivision or
+10 another school district are not the same operational function,
+11 so long as either both operational functions are eligible for
+12 weighting under this subsection or the operational function
+13 the individual performs for the school district is special
+14 education director. In either case, the school district shall
+15 be assigned the additional weighting for the type of operational
+16 function that the individual performs for the school district,
+17 and the school district shall not receive additional weighting
+18 for any other function performed by the individual. The
+19 operational function sharing arrangement does not need to be a
+20 newly implemented sharing arrangement to receive supplementary
+21 weighting under this subsection.
+22 Sec. 2. Section 257.11, subsection 5, paragraph a,
+23 subparagraph (2), Code 2027, is amended by adding the following
+24 new subparagraph divisions:
+25 NEW SUBPARAGRAPH DIVISION. (0a) “Career and technical
+26 education instructor” means a licensed teacher who holds a
+27 career and technical endorsement for grades five through twelve,
+28 including in agriculture, family consumer sciences, industrial
+29 technology, business, or information technology, or an individual
+30 who holds a career and technical education authorization for
+31 grades five through twelve.
+32 NEW SUBPARAGRAPH DIVISION. (0c) “School and career
+33 specialist” means an individual employed by a state-based
+34 national nonprofit organization that works with students at
+35 risk of dropping out of school or failing to transition
+LSB 1066YH (4) 92
+-2- mb/md 2/4
+
+H.F. _____
+1 into postsecondary education, the workforce, or military
+2 service by providing direct services to students to support
+3 success in school and the workplace, including life skills
+4 instruction, academic and career development programming,
+5 postsecondary transition assistance, leadership training, and
+6 employer engagement.
+7 EXPLANATION
+8 The inclusion of this explanation does not constitute agreement with
+9 the explanation’s substance by the members of the general assembly.
+10 This bill provides that information technology specialists,
+11 career and technical education instructors, and school and career
+12 specialists are eligible for shared operational functions for
+13 purposes of supplementary weighting. Under current law, school
+14 districts that share certain operational functions with another
+15 political subdivision are assigned a supplementary weighting for
+16 each shared operational function in order to provide additional
+17 funding to increase student opportunities and redirect more
+18 resources to student programming.
+19 The bill adds information technology specialists, career
+20 and technical education instructors, and school and career
+21 specialists to the list of positions that qualify for
+22 supplementary weighting when shared between a school district
+23 and another political subdivision for at least 20 percent of
+24 the school year. The bill provides that a school district that
+25 shares the operational function of one of these positions will
+26 receive a supplementary weighting of two pupils.
+27 The bill defines “career and technical education instructor”
+28 as a licensed teacher who holds a career and technical
+29 endorsement for grades 5 through 12, including in agriculture,
+30 family consumer sciences, industrial technology, business, or
+31 information technology, or an individual who holds a career and
+32 technical education authorization for grades 5 through 12.
+33 The bill defines “school and career specialist” as an
+34 individual employed by a state-based national nonprofit
+35 organization that works with students at risk of dropping
+LSB 1066YH (4) 92
+-3- mb/md 3/4
+
+H.F. _____
+1 out of school or failing to transition into postsecondary
+2 education, the workforce, or military service by providing direct
+3 services to students to support success in school and the
+4 workplace, including life skills instruction, academic and career
+5 development programming, postsecondary transition assistance,
+6 leadership training, and employer engagement.
+7 Current law provides that a school district who shares the
+8 operational function of a school resource officer will receive a
+9 supplementary weighting of two pupils. The bill increases the
+10 supplementary weighting to four pupils.
+LSB 1066YH (4) 92
+-4- mb/md 4/4

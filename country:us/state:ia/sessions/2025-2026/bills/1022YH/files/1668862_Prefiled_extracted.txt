@@ -1,0 +1,48 @@
+Title: 
+Official Title: 
+Source: versions - Prefiled
+Media Type: application/pdf
+Extracted With: pdfplumber
+Extractor Version: pdfplumber 0.11.8, pdfminer.six 20251107
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+HOUSE FILE _____
+BY COLLINS
+A BILL FOR
+1 An Act relating to the minimum age of peace officers in the
+2 department of public safety.
+3 BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF IOWA:
+TLSB 1022YH (5) 92
+rr/ns
+
+H.F. _____
+1 Section 1. Section 80.15, subsection 1, Code 2027, is amended
+2 to read as follows:
+3 1. An applicant to be a peace officer in the department
+4 shall not be appointed as a peace officer until the applicant
+5 has passed a satisfactory physical and mental examination.
+6 In addition, the applicant must be a citizen of the United
+7 States and be not less than t wenty-two twenty-one years of
+8 age. However, an applicant applying for assignment to provide
+9 protection and security for persons and property on the grounds
+10 of the state capitol complex or a peace officer candidate shall
+11 not be less than eighteen years of age. The mental examination
+12 shall be conducted under the direction or supervision of the
+13 commissioner and may be oral or written or both. An applicant
+14 shall take an oath on becoming a peace officer of the department,
+15 to uphold the laws and Constitution of the United States and
+16 Constitution of the State of Iowa.
+17 EXPLANATION
+18 The inclusion of this explanation does not constitute agreement with
+19 the explanation’s substance by the members of the general assembly.
+20 This bill decreases the minimum age for peace officers in
+21 the department of public safety from 22 to 21 years of age.
+22 Exceptions apply under current law, including peace officer
+23 candidates and peace officers assigned to the capitol complex,
+24 who cannot be less than 18 years of age. Peace officers in the
+25 department of natural resources must be at least 21 years of age
+26 under current law (Code section 456A.13).
+LSB 1022YH (5) 92
+-1- rr/ns 1/1
